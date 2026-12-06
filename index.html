@@ -3,60 +3,77 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fraidoon Leather | فروشگاه چرم</title>
 <style>
-body {
-  margin: 0;
-  font-family: Tahoma, sans-serif;
-  background: #f8f3ed;
-  color: #38251b;
-  text-align: center;
-}
-header {
-  background: #39251b;
-  color: white;
-  padding: 30px 10px;
-}
-h1 { font-size: 30px; }
-main { padding: 35px 15px; }
-.product {
-  background: white;
-  margin: 20px auto;
-  padding: 25px;
-  border-radius: 12px;
-  max-width: 400px;
-}
-footer {
-  background: #39251b;
-  color: white;
-  padding: 20px;
-}
+*{box-sizing:border-box}
+body{margin:0;font-family:Tahoma,sans-serif;background:#f8f3ed;color:#38251b}
+header{background:#39251b;color:white;padding:28px 12px;text-align:center}
+header h1{margin:0;font-size:27px}
+header p{margin:12px 0 0}
+h2{text-align:center;margin:30px 0 20px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding:15px;max-width:1000px;margin:auto}
+.card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 2px 9px #0002;text-align:center;padding-bottom:18px}
+.card img{width:100%;height:220px;object-fit:contain;background:#eee}
+.card h3{font-size:17px}
+.price{color:#8b572f;font-weight:bold}
+button{background:#287d49;color:white;border:0;border-radius:8px;padding:12px 18px;font-size:15px;cursor:pointer}
+footer{text-align:center;background:#39251b;color:white;padding:25px;margin-top:30px}
 </style>
 </head>
 <body>
+
 <header>
 <h1>Fraidoon Leather</h1>
-<p>کیفیت، زیبایی و اصالت چرم</p>
+<p>فروشگاه محصولات چرمی</p>
+<p>زیبایی، کیفیت و اصالت در انتخاب شما</p>
 </header>
-<main>
-<h2>به فروشگاه ما خوش آمدید</h2>
-<p>بهترین محصولات چرمی را با ما تجربه کنید.</p>
-<div class="product">
-<h2>کیف چرمی</h2>
-<p>محصولات با کیفیت و طراحی زیبا</p>
-</div>
-<div class="product">
-<h2>کفش چرمی</h2>
-<p>زیبایی و راحتی در کنار هم</p>
-</div>
-<div class="product">
-<h2>کمربند چرمی</h2>
-<p>ساخته شده با چرم باکیفیت</p>
-</div>
-</main>
+
+<h2>محصولات فروشگاه</h2>
+
+<div class="products" id="products"></div>
+
 <footer>
-<p>Fraidoon Leather © 2026</p>
+<p>برای سفارش و مشاوره با ما تماس بگیرید</p>
+<p>Fraidoon Leather</p>
 </footer>
+
+<script>
+const phone="989901201706";
+
+const items=[
+["ست چرمی مشکی","7000000","set-black.jpg"],
+["ست چرمی قهوه‌ای","7000000","set-brown.jpg"],
+["کیف پول قهوه‌ای","2500000","wallet-brown.jpg"],
+["کیف پول مشکی","2500000","wallet-black.jpg"],
+["کیف دوشی قهوه‌ای","4000000","bag-brown.jpg"],
+["کیف دوشی عسلی","4000000","bag-tan.jpg"],
+["ست چرمی جعبه چوبی","7000000","set-wood.jpg"]
+];
+
+const area=document.getElementById("products");
+
+items.forEach(item=>{
+const card=document.createElement("div");
+card.className="card";
+const img=document.createElement("img");
+img.src=item[2];
+img.alt=item[0];
+const name=document.createElement("h3");
+name.textContent=item[0];
+const price=document.createElement("p");
+price.className="price";
+price.textContent=Number(item[1]).toLocaleString("fa-IR")+" تومان";
+const btn=document.createElement("button");
+btn.textContent="سفارش در واتساپ";
+btn.onclick=()=>{
+const message="سلام، برای سفارش "+item[0]+" با قیمت "+Number(item[1]).toLocaleString("fa-IR")+" تومان پیام می‌دهم.";
+window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(message),"_blank");
+};
+card.append(img,name,price,btn);
+area.appendChild(card);
+});
+</script>
+
 </body>
 </html>
