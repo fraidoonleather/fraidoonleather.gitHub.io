@@ -3,249 +3,89 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Fraidoon Leather | فروشگاه محصولات چرمی</title>
-
 <style>
 *{box-sizing:border-box}
-body{
- margin:0;
- background:#100d09;
- color:#f7e7c0;
- font-family:Tahoma,sans-serif
-}
-a{text-decoration:none}
-.top{
- background:#080706;
- padding:12px;
- text-align:center;
- color:#eac45c;
- font-size:13px
-}
-header{
- text-align:center;
- padding:25px 12px;
- background:linear-gradient(120deg,#090807,#392314,#090807);
- border-bottom:2px solid #c69b36
-}
-.logo{
- font-family:Georgia,serif;
- font-size:35px;
- color:#eac45c;
- font-weight:bold
-}
-header p{color:white}
-nav{
- display:flex;
- justify-content:center;
- gap:25px;
- flex-wrap:wrap;
- padding:17px;
- background:#1b140e
-}
-nav a{color:#eac45c;font-size:14px}
-.hero{
- padding:45px 15px;
- text-align:center;
- background:linear-gradient(90deg,#100b07dd,#100b0799),
- url('https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=1200') center/cover
-}
-.hero h1{font-size:35px;color:#eac45c}
-.hero p{line-height:2;color:white}
-.btn{
- display:inline-block;
- background:#c69b36;
- color:#160e05;
- padding:13px 24px;
- border-radius:30px;
- font-weight:bold;
- margin-top:12px
-}
-.shipping{
- margin:18px;
- padding:25px;
- text-align:center;
- border:2px solid #c69b36;
- border-radius:15px;
- background:linear-gradient(120deg,#28190e,#090807)
-}
-.shipping h2{color:#f2ce65}
-.shipping p{line-height:2}
-h2.section{
- text-align:center;
- color:#eac45c;
- margin:35px 0 22px
-}
-.products{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:15px;
- padding:15px
-}
-.card{
- background:#251a11;
- border:1px solid #b68b35;
- border-radius:13px;
- overflow:hidden;
- text-align:center;
- padding-bottom:18px
-}
-.card img{
- width:100%;
- height:210px;
- object-fit:cover
-}
-.card h3{font-size:16px;padding:0 5px}
-.card p{
- font-size:13px;
- color:#e6c77d;
- line-height:1.8
-}
-.price{
- color:#f5d16a;
- font-size:17px;
- font-weight:bold;
- margin:12px
-}
-.card a{
- display:inline-block;
- background:#c69b36;
- color:#160e05;
- padding:10px 14px;
- border-radius:20px;
- font-size:12px;
- font-weight:bold
-}
-.services{
- display:flex;
- justify-content:space-around;
- gap:10px;
- flex-wrap:wrap;
- padding:25px 10px;
- text-align:center;
- background:#21160e;
- color:#edce78
-}
-.services div{padding:10px}
-footer{
- text-align:center;
- padding:30px 12px;
- background:#080706;
- border-top:2px solid #b68b35;
- line-height:2
-}
-footer h2{color:#eac45c}
-@media(max-width:650px){
- .logo{font-size:27px}
- .hero h1{font-size:27px}
- .products{
-  grid-template-columns:repeat(2,1fr);
-  gap:9px;
-  padding:9px
- }
- .card img{height:155px}
- nav{gap:13px}
- .price{font-size:14px}
-}
+body{margin:0;background:#f8f6f1;color:#252525;font-family:Tahoma,sans-serif}
+header{background:#171717;color:#d9bd85;text-align:center;padding:28px 12px}
+header h1{font-family:Georgia,serif;font-size:30px;margin:0}
+header p{color:#eee;margin-bottom:0}
+nav{background:#292929;text-align:center;padding:14px}
+nav a{color:#e0c58d;text-decoration:none;margin:0 12px;font-size:14px}
+.hero{text-align:center;padding:55px 15px;background:#e9e1d3}
+.hero h2{font-size:27px;color:#352719}
+.hero p{line-height:2}
+.section{text-align:center;margin:35px 10px 20px;font-size:23px}
+.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;padding:15px;max-width:1100px;margin:auto}
+.card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 3px 15px #00000012;text-align:center;padding-bottom:20px}
+.card img{width:100%;height:230px;object-fit:cover}
+.card h3{font-size:19px}
+.card p{color:#777;line-height:1.8}
+.price{font-size:19px;color:#97703c;font-weight:bold}
+.btn{display:inline-block;background:#292018;color:white;padding:12px 25px;border-radius:7px;text-decoration:none;margin-top:10px}
+.services{display:flex;justify-content:center;flex-wrap:wrap;gap:20px;padding:30px 10px;background:#eee6da;text-align:center}
+.services div{padding:12px}
+footer{background:#171717;color:#eee;text-align:center;padding:30px 12px;line-height:2}
+footer h2{color:#d9bd85}
+footer a{color:#d9bd85}
 </style>
 </head>
-
 <body>
 
-<div style="width:100%">
-<img src="Fraidoon%20Leather%20Luxury%20Collection.png"
-alt="Fraidoon Leather"
-style="display:block;width:100%;height:auto">
-</div>
-
-<div class="top">
-🌍 ارسال به سراسر جهان | Worldwide Shipping
-</div>
-
 <header>
-<div class="logo">Fraidoon Leather</div>
-<h3>PREMIUM LEATHER GOODS</h3>
-<p>فروشگاه محصولات چرمی</p>
-<p>زیبایی، کیفیت و اصالت در انتخاب شما</p>
+<h1>Fraidoon Leather</h1>
+<p>فروشگاه تخصصی محصولات چرمی</p>
+<p>زیبایی، کیفیت و اصالت</p>
 </header>
 
 <nav>
 <a href="#home">خانه</a>
 <a href="#products">محصولات</a>
-<a href="#shipping">ارسال جهانی</a>
 <a href="#contact">تماس با ما</a>
 </nav>
 
 <section class="hero" id="home">
-<h1>Fraidoon Leather</h1>
-<h2>زیبایی در کنار اصالت</h2>
-<p>مجموعه‌ای از محصولات چرمی شیک و باکیفیت</p>
+<h2>کالکشن لوکس محصولات چرمی</h2>
+<p>انتخابی شیک برای سلیقه‌های خاص</p>
+<p>محصولات چرمی با طراحی زیبا و کیفیت عالی</p>
 <a class="btn" href="#products">مشاهده محصولات</a>
 </section>
 
-<section class="shipping" id="shipping">
-<h2>🌍 ارسال به سراسر جهان</h2>
-<h3>Worldwide Shipping</h3>
-<p>
-برای هماهنگی مقصد، هزینه و شرایط ارسال
-با ما از طریق واتساپ تماس بگیرید.
-</p>
-</section>
-
-<h2 class="section" id="products">
-محصولات فروشگاه
-</h2>
+<h2 class="section" id="products">محصولات فروشگاه</h2>
 
 <div class="products">
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1624222247344-550fb8d664a0?w=600" alt="ست چرمی مشکی">
-<h3>ست چرمی مشکی</h3>
-<p>ست شیک و زیبا</p>
+<img src="https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=700&q=80" alt="ست چرمی">
+<h3>ست چرمی لوکس</h3>
+<p>رنگ مشکی و قهوه‌ای</p>
 <div class="price">۷,۰۰۰,۰۰۰ تومان</div>
-<a href="https://wa.me/989901201706?text=سلام،%20ست%20چرمی%20مشکی%20را%20می‌خواهم">
-سفارش در واتساپ
-</a>
+<a class="btn" href="https://wa.me/9898901201706?text=سلام،%20برای%20ست%20چرمی%20سفارش%20دارم">سفارش در واتساپ</a>
 </div>
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600" alt="ست چرمی قهوه‌ای">
-<h3>ست چرمی قهوه‌ای</h3>
-<p>ست شیک و کلاسیک</p>
-<div class="price">۷,۰۰۰,۰۰۰ تومان</div>
-<a href="https://wa.me/989901201706?text=سلام،%20ست%20چرمی%20قهوه‌ای%20را%20می‌خواهم">
-سفارش در واتساپ
-</a>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1627123424574-724758594e93?w=600" alt="کیف جیبی">
-<h3>کیف جیبی زرشکی</h3>
-<p>زیبا و جادار</p>
-<div class="price">۴,۰۰۰,۰۰۰ تومان</div>
-<a href="https://wa.me/989901201706?text=سلام،%20کیف%20جیبی%20زرشکی%20را%20می‌خواهم">
-سفارش در واتساپ
-</a>
-</div>
-
-<div class="card">
-<img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600" alt="کیف دستی">
-<h3>کیف دستی چرمی</h3>
+<img src="https://images.unsplash.com/photo-1622560480654-d96214fdc887?auto=format&fit=crop&w=700&q=80" alt="کیف چرمی">
+<h3>کیف پول چرمی</h3>
 <p>طراحی شیک و کاربردی</p>
-<div class="price">۵,۵۰۰,۰۰۰ تومان</div>
-<a href="https://wa.me/989901201706?text=سلام،%20کیف%20دستی%20را%20می‌خواهم">
-سفارش در واتساپ
-</a>
+<div class="price">۴,۰۰۰,۰۰۰ تومان</div>
+<a class="btn" href="https://wa.me/9898901201706?text=سلام،%20برای%20کیف%20پول%20سفارش%20دارم">سفارش در واتساپ</a>
 </div>
 
 <div class="card">
-<img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600" alt="کیف اسپرت">
+<img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=700&q=80" alt="کیف اسپرت">
 <h3>کیف چرمی اسپرت</h3>
-<p>زیبا و مناسب استفاده روزانه</p>
+<p>زیبا، شیک و مناسب استفاده روزانه</p>
 <div class="price">۵,۵۰۰,۰۰۰ تومان</div>
-<a href="https://wa.me/989901201706?text=سلام،%20کیف%20اسپرت%20را%20می‌خواهم">
-سفارش در واتساپ
-</a>
+<a class="btn" href="https://wa.me/9898901201706?text=سلام،%20برای%20کیف%20اسپرت%20سفارش%20دارم">سفارش در واتساپ</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=700&q=80" alt="کیف دستی">
+<h3>کیف دستی چرمی</h3>
+<p>طراحی خاص و باکیفیت</p>
+<div class="price">۵,۵۰۰,۰۰۰ تومان</div>
+<a class="btn" href="https://wa.me/9898901201706?text=سلام،%20برای%20کیف%20دستی%20سفارش%20دارم">سفارش در واتساپ</a>
 </div>
 
 </div>
@@ -253,16 +93,14 @@ style="display:block;width:100%;height:auto">
 <div class="services">
 <div>✦ کیفیت و اصالت</div>
 <div>✦ پشتیبانی مشتریان</div>
-<div>✦ هماهنگی ارسال جهانی</div>
+<div>✦ سفارش از طریق واتساپ</div>
 </div>
 
 <footer id="contact">
 <h2>Fraidoon Leather</h2>
 <p>برای سفارش و مشاوره با ما تماس بگیرید</p>
-<a class="btn" href="https://wa.me/989901201706">
-تماس از طریق واتساپ
-</a>
-<p>Fraidoon Leather | Premium Leather Goods</p>
+<a class="btn" href="https://wa.me/9898901201706">ارتباط با واتساپ</a>
+<p>Fraidoon Leather | Premium Leather Collection</p>
 </footer>
 
 </body>
