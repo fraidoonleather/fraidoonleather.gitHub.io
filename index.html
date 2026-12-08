@@ -4,70 +4,123 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Fraidoon Leather | فروشگاه چرم</title>
+<title>Fraidoon Leather | فروشگاه محصولات چرمی</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;font-family:Tahoma,sans-serif;background:#f8f3ed;color:#38251b}
-header{background:#39251b;color:white;padding:28px 12px;text-align:center}
-header h1{margin:0;font-size:27px}
-header p{margin:12px 0 0}
-h2{text-align:center;margin:30px 0 20px}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;padding:15px;max-width:1000px;margin:auto}
-.card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 2px 9px #0002;text-align:center;padding-bottom:18px}
-.card img{width:100%;height:220px;object-fit:contain;background:#eee}
-.card h3{font-size:17px}
-.price{color:#8b572f;font-weight:bold}
-button{background:#287d49;color:white;border:0;border-radius:8px;padding:12px 18px;font-size:15px;cursor:pointer}
-footer{text-align:center;background:#39251b;color:white;padding:25px;margin-top:30px}
+body{margin:0;background:#100d09;color:#f7e7c0;font-family:Tahoma,sans-serif}
+a{color:inherit;text-decoration:none}
+.top{background:#080706;padding:12px;text-align:center;color:#eac45c;font-size:13px}
+header{text-align:center;padding:25px 12px;background:linear-gradient(120deg,#090807,#392314,#090807);border-bottom:2px solid #c69b36}
+.logo{font-family:Georgia,serif;font-size:35px;color:#eac45c;font-weight:bold}
+header p{margin:8px 0;color:#fff}
+nav{display:flex;justify-content:center;gap:25px;flex-wrap:wrap;padding:17px;background:#1b140e}
+nav a{color:#eac45c;font-size:14px}
+.hero{padding:45px 15px;text-align:center;background:linear-gradient(90deg,#100b07dd,#100b0799),url('https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=1200') center/cover}
+.hero h1{font-size:35px;color:#eac45c}
+.hero p{line-height:2;color:white}
+.btn{display:inline-block;background:#c69b36;color:#160e05;padding:13px 24px;border-radius:30px;font-weight:bold;margin-top:12px}
+.shipping{margin:18px;padding:25px;text-align:center;border:2px solid #c69b36;border-radius:15px;background:linear-gradient(120deg,#28190e,#090807)}
+.shipping h2{color:#f2ce65;margin:5px}
+.shipping p{line-height:2}
+h2.section{text-align:center;color:#eac45c;margin:35px 0 22px}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;padding:12px}
+.card{background:#251a11;border:1px solid #b68b35;border-radius:13px;overflow:hidden;text-align:center;padding-bottom:15px}
+.card img{width:100%;height:190px;object-fit:cover}
+.card h3{font-size:15px;padding:0 5px}
+.card p{font-size:12px;color:#e6c77d;line-height:1.8}
+.card a{display:inline-block;background:#c69b36;color:#160e05;padding:9px 13px;border-radius:20px;font-size:12px}
+.services{display:flex;justify-content:space-around;gap:10px;flex-wrap:wrap;padding:25px 10px;text-align:center;background:#21160e;color:#edce78}
+.services div{padding:10px}
+footer{text-align:center;padding:30px 12px;background:#080706;border-top:2px solid #b68b35;line-height:2}
+footer h2{color:#eac45c}
+@media(max-width:650px){
+.logo{font-size:27px}
+.hero h1{font-size:27px}
+.products{grid-template-columns:repeat(2,1fr);gap:9px}
+.card img{height:155px}
+nav{gap:13px}
+}
 </style>
 </head>
 <body>
 
+<div class="top">
+🌍 ارسال به سراسر جهان | Worldwide Shipping
+</div>
+
 <header>
-<h1>Fraidoon Leather</h1>
+<div class="logo">Fraidoon Leather</div>
+<h3>PREMIUM LEATHER GOODS</h3>
 <p>فروشگاه محصولات چرمی</p>
 <p>زیبایی، کیفیت و اصالت در انتخاب شما</p>
 </header>
 
-<h2>محصولات فروشگاه</h2>
+<nav>
+<a href="#home">خانه</a>
+<a href="#products">محصولات</a>
+<a href="#shipping">ارسال جهانی</a>
+<a href="#contact">تماس با ما</a>
+</nav>
 
-<div class="products" id="products"></div>
+<section class="hero" id="home">
+<h1>Fraidoon Leather</h1>
+<h2>زیبایی در کنار اصالت</h2>
+<p>مجموعه‌ای از کیف پول، کیف دستی و کمربند چرمی</p>
+<a class="btn" href="#products">مشاهده محصولات</a>
+</section>
 
-<footer>
+<section class="shipping" id="shipping">
+<h2>🌍 ارسال به سراسر جهان</h2>
+<h3>Worldwide Shipping</h3>
+<p>با اطمینان خرید کنید؛ برای هماهنگی مقصد، هزینه و شرایط ارسال با ما تماس بگیرید.</p>
+</section>
+
+<h2 class="section" id="products">محصولات فروشگاه</h2>
+
+<div class="products">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1627123424574-724758594e93?w=600" alt="کیف پول چرمی">
+<h3>کیف پول چرمی</h3>
+<p>مشکی و قهوه‌ای</p>
+<a href="https://wa.me/989901201706?text=سلام،%20قیمت%20کیف%20پول%20چرمی%20را%20می‌خواهم">سفارش در واتساپ</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600" alt="کیف دستی">
+<h3>کیف دستی و اداری</h3>
+<p>طراحی شیک و باکیفیت</p>
+<a href="https://wa.me/989901201706?text=سلام،%20قیمت%20کیف%20دستی%20را%20می‌خواهم">سفارش در واتساپ</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1624222247344-550fb8d664a0?w=600" alt="کمربند چرمی">
+<h3>کمربند چرمی</h3>
+<p>مشکی و قهوه‌ای</p>
+<a href="https://wa.me/989901201706?text=سلام،%20قیمت%20کمربند%20چرمی%20را%20می‌خواهم">سفارش در واتساپ</a>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600" alt="کیف چرمی">
+<h3>کیف جیبی و چرمی</h3>
+<p>زیبا و کاربردی</p>
+<a href="https://wa.me/989901201706?text=سلام،%20قیمت%20کیف%20چرمی%20را%20می‌خواهم">سفارش در واتساپ</a>
+</div>
+
+</div>
+
+<div class="services">
+<div>✦ کیفیت و اصالت</div>
+<div>✦ پشتیبانی مشتریان</div>
+<div>✦ هماهنگی ارسال جهانی</div>
+</div>
+
+<footer id="contact">
+<h2>Fraidoon Leather</h2>
 <p>برای سفارش و مشاوره با ما تماس بگیرید</p>
-<p>Fraidoon Leather</p>
+<a class="btn" href="https://wa.me/989901201706">تماس از طریق واتساپ</a>
+<p>Fraidoon Leather | Premium Leather Goods</p>
 </footer>
-
-<script>
-const phone="989901201706";
-
-const items=[
-
-];
-
-const area=document.getElementById("products");
-
-items.forEach(item=>{
-const card=document.createElement("div");
-card.className="card";
-const img=document.createElement("img");
-img.src=item[2];
-img.alt=item[0];
-const name=document.createElement("h3");
-name.textContent=item[0];
-const price=document.createElement("p");
-price.className="price";
-price.textContent=Number(item[1]).toLocaleString("fa-IR")+" تومان";
-const btn=document.createElement("button");
-btn.textContent="سفارش در واتساپ";
-btn.onclick=()=>{
-const message="سلام، برای سفارش "+item[0]+" با قیمت "+Number(item[1]).toLocaleString("fa-IR")+" تومان پیام می‌دهم.";
-window.open("https://wa.me/"+phone+"?text="+encodeURIComponent(message),"_blank");
-};
-card.append(img,name,price,btn);
-area.appendChild(card);
-});
-</script>
 
 </body>
 </html>
