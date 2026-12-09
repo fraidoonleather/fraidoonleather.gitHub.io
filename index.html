@@ -28,7 +28,50 @@ nav a{color:#e0c58d;text-decoration:none;margin:0 12px;font-size:14px}
 .services div{padding:12px}
 footer{background:#171717;color:#eee;text-align:center;padding:30px 12px;line-height:2}
 footer h2{color:#d9bd85}
-footer a{color:#d9bd85}
+footer a{color:#d9bd85} 
+/* اصلاح نمایش سایت در موبایل */
+@media screen and (max-width: 768px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+  }
+
+  header, nav, footer {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .hero, .section, .products, .card {
+    width: 100%;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .products {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 10px;
+  }
+
+  .card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+  }
+
+  .services {
+    flex-direction: column;
+  }
+
+  img {
+    max-width: 100%;
+  }
+}
+
 </style>
 </head>
 <body>
