@@ -117,7 +117,72 @@ footer a{color:#d9bd85}
 }
   
 
+/* Mobile Responsive Design */
+@media screen and (max-width: 600px) {
+  header {
+    padding: 22px 12px;
+  }
 
+  header h1 {
+    font-size: 26px;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    padding: 12px;
+  }
+
+  nav a {
+    display: inline-block;
+    padding: 8px;
+  }
+
+  .hero {
+    padding: 24px 12px;
+  }
+
+  .hero h2 {
+    font-size: 23px;
+  }
+
+  .products,
+  #products {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 16px;
+    padding: 12px;
+  }
+
+  .card {
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .card img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .services {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 10px;
+    padding: 12px;
+  }
+
+  footer {
+    padding: 22px 12px;
+    text-align: center;
+  }
+
+  .btn {
+    display: inline-block;
+    max-width: 100%;
+  }
+}
 </style>
 </head>
 <body>
