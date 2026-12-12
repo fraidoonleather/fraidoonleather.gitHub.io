@@ -344,13 +344,116 @@ function setLanguage(lang) {
   function change(selector, faTexts, enTexts) {
     document.querySelectorAll(selector).forEach((el, i) => {
       const value = fa ? (faTexts[i] ?? faTexts[0]) : (enTexts[i] ?? enTexts[0]);
-      if (value !== undefined) el.textContent = value;
-    });  document.querySelectorAll('.price').forEach(el => {
-    const faText = el.dataset.fa;
-    const enText = el.dataset.en;
-    if (faText && enText) {
-      el.textContent = fa ? faText : enText;
+
+function setLanguage(lang) {
+  const fa = lang === 'fa';
+
+  document.documentElement.lang = fa ? 'fa' : 'en';
+  document.documentElement.dir = fa ? 'rtl' : 'ltr';
+
+  function change(selector, faTexts, enTexts) {
+    document.querySelectorAll(selector).forEach((el, i) => {
+      const value = fa
+        ? (faTexts[i] ?? faTexts[0])
+        : (enTexts[i] ?? enTexts[0]);
+
+      if (value !== undefined) {
+        el.textContent = value;
+      }
+    });
+  }
+
+  change('header p',
+    ['فروشگاه تخصصی محصولات چرمی', 'زیبایی، کیفیت و اصالت'],
+    ['Premium Leather Store', 'Beauty, Quality & Authenticity']
+  );
+
+  change('nav a',
+    ['خانه', 'محصولات', 'تماس با ما'],
+    ['Home', 'Products', 'Contact Us']
+  );
+
+  change('.hero h2',
+    ['کالکشن لوکس محصولات چرمی'],
+    ['Luxury Leather Collection']
+  );
+
+  change('.hero p',
+    ['انتخابی شیک برای سلیقه‌های خاص', 'محصولات چرمی با طراحی زیبا و کیفیت عالی'],
+    ['A stylish choice for unique tastes', 'Beautifully designed leather products with excellent quality']
+  );
+
+  change('.hero .btn',
+    ['مشاهده محصولات'],
+    ['View Products']
+  );
+
+  change('h2.section',
+    ['فروشگاه'],
+    ['Our Products']
+  );
+
+  change('.card h3',
+    ['ست چرمی لوکس', 'کیف پول چرمی', 'کیف چرمی اسپرت', 'کیف دستی چرمی', 'کیف پول جیبی چرمی'],
+    ['Luxury Leather Gift Set', 'Leather Wallet', 'Leather Shoulder Bag', 'Leather Handbag', 'Leather Pocket Wallet']
+  );
+
+  change('.card p',
+    ['رنگ مشکی و قهوه‌ای', 'طراحی شیک و کاربردی', 'زیبا، شیک و مناسب استفاده روزانه', 'طراحی خاص و باکیفیت', 'دو رنگ مشکی و قرمز، طراحی شیک و کاربردی'],
+    ['Black and brown colors', 'Stylish and practical design', 'Elegant and suitable for everyday use', 'Special design and premium quality', 'Black and red, stylish and practical design']
+  );
+
+  change('div[style*="linear-gradient"] h2',
+    ['فروش عمده و پرچون'],
+    ['Wholesale & Retail']
+  );
+
+  change('div[style*="linear-gradient"] p',
+    [
+      'همکاری و ارسال سفارش به ایران و سراسر جهان',
+      'خرید تکی و سفارش عمده با قیمت ویژه و کیفیت تضمینی',
+      '✦ کیفیت ممتاز | همکاری مطمئن | ارسال سریع ✦'
+    ],
+    [
+      'Partnership and order delivery to Iran and worldwide',
+      'Retail and wholesale orders at special prices with guaranteed quality',
+      '✦ Premium Quality | Trusted Partnership | Fast Delivery ✦'
+    ]
+  );
+
+  change('.services div',
+    ['✦ کیفیت و اصالت', '✦ پشتیبانی مشتریان', '✦ سفارش از طریق واتساپ', '✦ فروش عمده و پرچون'],
+    ['✦ Quality & Authenticity', '✦ Customer Support', '✦ WhatsApp Orders', '✦ Wholesale & Retail']
+  );
+
+  change('footer p:first-of-type',
+    ['برای سفارش و مشاوره با ما تماس بگیرید'],
+    ['Contact us for orders and inquiries']
+  );
+
+  change('footer .btn',
+    ['ارتباط با واتساپ'],
+    ['Contact us on WhatsApp']
+  );
+
+  change('.card .btn',
+    ['سفارش در واتساپ'],
+    ['Order via WhatsApp']
+  );
+
+  document.querySelectorAll('[data-fa][data-en]').forEach(el => {
+    el.textContent = fa ? el.dataset.fa : el.dataset.en;
+  });
+
+  document.querySelectorAll('.price').forEach(el => {
+    if (el.dataset.fa && el.dataset.en) {
+      el.textContent = fa ? el.dataset.fa : el.dataset.en;
     }
+  });
+}
+
+setLanguage('fa');
+      
   });
   }
 
