@@ -398,7 +398,7 @@ function setLanguage(lang) {
       const persian = '۰۱۲۳۴۵۶۷۸۹';
       const arabic = '٠١٢٣٤٥٦٧٨٩';
       const english = '0123456789';
-
+el.textContent = el.textContent.replace(/تومان|Toman/g, fa ? 'تومان' : 'Toman');
       el.textContent = el.textContent.replace(/[۰-۹٠-٩0-9]/g, d => {
         let i = persian.indexOf(d);
         if (i < 0) i = arabic.indexOf(d);
