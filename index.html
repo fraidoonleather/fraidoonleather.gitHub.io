@@ -338,7 +338,13 @@ function setLanguage(lang) {
     document.querySelectorAll(selector).forEach((el, i) => {
       const value = fa ? (faTexts[i] ?? faTexts[0]) : (enTexts[i] ?? enTexts[0]);
       if (value !== undefined) el.textContent = value;
-    });
+    });  document.querySelectorAll('.price').forEach(el => {
+    const faText = el.dataset.fa;
+    const enText = el.dataset.en;
+    if (faText && enText) {
+      el.textContent = fa ? faText : enText;
+    }
+  });
   }
 
   change('header p',
