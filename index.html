@@ -334,7 +334,7 @@ function setLanguage(lang) {
 
   function change(selector, faTexts, enTexts) {
     document.querySelectorAll(selector).forEach((el, i) => {
-      const value = fa ? faTexts[i] : enTexts[i];
+      const value = fa ? (faTexts[i] ?? faTexts[0]) : (enTexts[i] ?? enTexts[0]);
       if (value !== undefined) el.textContent = value;
     });
   }
