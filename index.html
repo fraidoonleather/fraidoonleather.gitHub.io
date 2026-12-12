@@ -422,18 +422,30 @@ change('div[style*="linear-gradient"] p',
 'Premium Leather Products | Excellent Quality | Reliable Service'
 ]
 );
-    document.querySelectorAll('.price').forEach(el => {
-      const persian = '۰۱۲۳۴۵۶۷۸۹';
-      const arabic = '٠١٢٣٤٥٦٧٨٩';
-      const english = '0123456789';
-el.textContent = el.textContent.replace(/تومان|Toman/g, fa ? 'تومان' : 'Toman');
-      el.textContent = el.textContent.replace(/[۰-۹٠-٩0-9]/g, d => {
-        let i = persian.indexOf(d);
-        if (i < 0) i = arabic.indexOf(d);
-        if (i < 0) i = english.indexOf(d);
-        return fa ? persian[i] : english[i];
-      });
-    });
+ 
+
+document.querySelectorAll('.price').forEach(el => {
+  const digits = '۰۱۲۳۴۵۶۷۸۹';
+  const arabicDigits = '٠١٢٣٤٥٦٧٨٩';
+
+  let number = el.textContent.replace(/[۰-۹٠-٩]/g, d => {
+    let i = digits.indexOf(d);
+    if (i < 0) i = arabicDigits.indexOf(d);
+    return String(i);
+  });
+
+  number = number.replace(/[^0-9]/g, '');
+
+  if (!number) return;
+
+  const formatted = new Intl.NumberFormat(
+    fa ? 'fa-IR' : 'en-US'
+  ).format(Number(number));
+
+  el.textContent = formatted + ' ' + (fa ? 'تومان' : 'toman');
+});
+    
+          
 
   }
 
