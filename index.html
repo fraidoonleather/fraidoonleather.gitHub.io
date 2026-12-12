@@ -391,9 +391,34 @@ function setLanguage(lang) {
   );
 
   change('footer .btn',
-    ['سفارش از طریق واتساپ'],
-    ['Order via WhatsApp']
-  );
+['سفارش از طریق واتساپ'],
+['Order via WhatsApp']
+);
+
+change('.card .btn',
+['سفارش در واتساپ'],
+['Order via WhatsApp']
+);
+change('div[style*="linear-gradient"] h2',
+['Wholesale & Retail','Wholesale & Retail']
+);
+
+change('div[style*="linear-gradient"] p',
+[
+'همکاری و ارسال سفارش به ایران و سراسر جهان',
+'خرید تکی و سفارش عمده با قیمت ویژه و کیفیت تضمینی',
+'✦ کیفیت ممتاز | همکاری مطمئن | ارسال سریع ✦',
+'به مشتریان داخل ایران و سراسر جهان خوش‌آمد می‌گوییم.',
+'محصولات چرمی ممتاز | کیفیت عالی | خدمات قابل اعتماد'
+],
+[
+'Wholesale and retail orders with worldwide delivery.',
+'Single and bulk orders at special prices with guaranteed quality.',
+'✦ Premium Quality | Trusted Partnership | Fast Delivery ✦',
+'We welcome customers from Iran and around the world.',
+'Premium Leather Products | Excellent Quality | Reliable Service'
+]
+);
     document.querySelectorAll('.price').forEach(el => {
       const persian = '۰۱۲۳۴۵۶۷۸۹';
       const arabic = '٠١٢٣٤٥٦٧٨٩';
