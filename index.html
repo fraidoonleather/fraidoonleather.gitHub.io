@@ -452,7 +452,7 @@ function setLanguage(lang) {
 
 
 document.querySelectorAll('.card').forEach((card) => {
-  const btn = card.querySelector('a.btn[href*="wa.me"]');
+  const btn = card.querySelector('a.btn');
   if (!btn) return;
 
   const productName = card.querySelector('h3')?.textContent.trim();
