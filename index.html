@@ -463,7 +463,9 @@ document.querySelectorAll('.card').forEach((card) => {
     ? 'سلام، برای سفارش ' + productName + ' پیام می‌دهم. لطفاً راهنمایی کنید.'
     : 'Hello, I would like to order: ' + productName + '. Please guide me.';
 
-  btn.href = 'https://wa.me/989901201706?text=' + encodeURIComponent(message);
+  
+btn.href = 'https://wa.me/989901201706?text=' + encodeURIComponent(message);
+
   btn.target = '_blank';
   btn.rel = 'noopener noreferrer';
   btn.textContent = fa ? 'سفارش در واتساپ' : 'Order on WhatsApp';
