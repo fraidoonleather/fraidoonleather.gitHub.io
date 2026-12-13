@@ -449,33 +449,44 @@ function setLanguage(lang) {
     }
   });
 
-  document.querySelectorAll('.card .btn[href^="https://wa.me/"]'
-    const namesFa = [
-      'ست چرمی لوکس',
-      'کیف پول چرمی',
-      'کیف چرمی اسپرت',
-      'کیف دستی چرمی',
-      'کیف پول جیبی چرمی'
-    ];
 
-    const namesEn = [
-      'Luxury Leather Gift Set',
-      'Leather Wallet',
-      'Leather Shoulder Bag',
-      'Leather Handbag',
-      'Leather Pocket Wallet'
-    ];
+document.querySelectorAll('.card').forEach((card, i) => {
+  const btn = card.querySelector('a.btn[href*="wa.me"]');
+  if (!btn) return;
 
-    el.textContent = fa ? 'سفارش در واتساپ' : 'Order via WhatsApp';
+  const namesFa = [
+    'ست چرمی لوکس',
+    'کیف پول چرمی',
+    'کیف چرمی اسپرت',
+    'کیف دستی چرمی',
+    'کیف پول جیبی چرمی'
+  ];
 
-    const message = fa
-      ? 'سلام، برای ' + namesFa[i] + ' سفارش دارم'
-      : 'Hello, I would like to order: ' + namesEn[i];
+  const namesEn = [
+    'Luxury Leather Gift Set',
+    'Leather Wallet',
+    'Leather Shoulder Bag',
+    'Leather Handbag',
+    'Leather Pocket Wallet'
+  ];
 
-    el.href = 'https://wa.me/989901201706?text=' +
-      encodeURIComponent(message);
-el.target = '_blank';  });
+  const message = fa
+    ? 'سلام، برای ' + namesFa[i] + ' سفارش دارم.'
+    : 'Hello, I would like to order: ' + namesEn[i];
+
+  btn.href = 'https://wa.me/989901201706?text=' +
+    encodeURIComponent(message);
+
+  btn.target = '_blank';
+  btn.rel = 'noopener';
+  btn.textContent = fa ? 'سفارش در واتساپ' : 'Order on WhatsApp';
+});
+
 }
+
+window.setLanguage = setLanguage;
+setLanguage('fa');
+  
 
 window.setLanguage = setLanguage;
 setLanguage('fa');
