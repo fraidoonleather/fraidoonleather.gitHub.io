@@ -312,6 +312,15 @@ nav a {
 <div class="price" data-fa="۶,۵۰۰,۰۰۰ تومان" data-en="6,500,000 toman">۶,۵۰۰,۰۰۰ تومان</div>
 <a class="btn" href="https://wa.me/989901201706?text=سلام،%20برای%20کیف%20دستی%20سفارش%20دارم">سفارش در واتساپ</a>
 </div>
+  
+<div class="card">
+  <img src="./IMG-20261211-WA0005.jpg" alt="ست چرمی چهار تکه">
+  <h3>ست چرمی چهار تکه</h3>
+  <p>شامل کیف پول بزرگ، کیف پول کوچک، کمربند و جاکلیدی</p>
+  <div class="price" data-fa="۷,۰۰۰,۰۰۰ تومان" data-en="7,000,000 toman">۷,۰۰۰,۰۰۰ تومان</div>
+  <a class="btn" href="https://wa.me/989901201706?text=سلام، برای سفارش ست چرمی چهار تکه پیام می‌دهم.">سفارش در واتساپ</a>
+</div>
+
 
 <div class="card">
   <img src="./Premium%20Leather%20Wallet%20Showcase.png" alt="کیف پول چرمی">
@@ -400,15 +409,37 @@ function setLanguage(lang) {
     ['Our Products']
   );
 
-  change('.card h3',
-    ['ست چرمی لوکس','ست چرمی'  ', 'کیف چرمی اسپرت', 'کیف دستی چرمی'],
-    ['Luxury Leather Gift Set', 'Leather set', 'Leather Shoulder Bag', 'Leather Handbag']
-  );
+change('.card h3',
+[
+  'ست چرمی لوکس',
+  'ست چرمی',
+  'کیف چرمی اسپرت',
+  'کیف دستی چرمی',
+  'ست چرمی چهار تکه'
+],
+[
+  'Luxury Leather Gift Set',
+  'Leather Set',
+  'Leather Shoulder Bag',
+  'Leather Handbag',
+  'Four-Piece Leather Set'
+]);
 
-  change('.card p',
-    ['رنگ مشکی و قهوه‌ای', 'طراحی شیک و کاربردی', 'زیبا، شیک و مناسب استفاده روزانه', 'طراحی خاص و باکیفیت', 'دو رنگ مشکی و قرمز، طراحی شیک و کاربردی'],
-    ['Black and brown colors', 'Stylish and practical design', 'Elegant and suitable for everyday use', 'Special design and premium quality', 'Black and red, stylish and practical design']
-  );
+change('.card p',
+[
+  'رنگ مشکی و قهوه‌ای',
+  'طراحی شیک و کاربردی',
+  'زیبا، شیک و مناسب استفاده روزانه',
+  'طراحی خاص و باکیفیت',
+  'شامل کیف پول بزرگ، کیف پول کوچک، کمربند و جاکلیدی'
+],
+[
+  'Black and brown colors',
+  'Stylish and practical design',
+  'Elegant and suitable for everyday use',
+  'Special design and premium quality',
+  'Includes large wallet, small wallet, belt and keychain'
+]);  
 
   change('body > div[style*="linear-gradient"] h2',
     ['فروش عمده و پرچون'],
