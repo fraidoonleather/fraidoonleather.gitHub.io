@@ -247,9 +247,11 @@ nav a {
 <img src="./Fraidoon-Leather-Banner%20(1).webp" alt="Fraidoon Leather">
   </div>
  <section class="hero" id="home"> 
-<h2>کالکشن لوکس محصولات چرمی</h2>
-<p>انتخابی شیک برای سلیقه‌های خاص</p>
-<p>محصولات چرمی با طراحی زیبا و کیفیت عالی</p>
+<h2 data-fa="کالکشن لوکس محصولات چرمی" data-en="Luxury Leather Collection">کالکشن لوکس محصولات چرمی</h2>
+
+<p data-fa="انتخابی شیک برای سلیقه‌های خاص" data-en="A stylish choice for special tastes">انتخابی شیک برای سلیقه‌های خاص</p>
+
+<p data-fa="محصولات چرمی با طراحی زیبا و کیفیت عالی" data-en="Leather products with beautiful design and premium quality">محصولات چرمی با طراحی زیبا و کیفیت عالی</p>
 <a class="btn" href="#products">مشاهده محصولات</a>
 </section>
 
@@ -390,7 +392,21 @@ function setLanguage(lang) {
     ['مشاهده محصولات'],
     ['View Products']
   );
+change('.hero h2',
+['کالکشن لوکس محصولات چرمی'],
+['Luxury Leather Collection']
+);
 
+change('.hero p',
+[
+'انتخابی شیک برای سلیقه‌های خاص',
+'محصولات چرمی با طراحی زیبا و کیفیت عالی'
+],
+[
+'A stylish choice for special tastes',
+'Leather products with beautiful design and premium quality'
+]
+);
   change('h2.section',
     ['محصولات فروشگاه'],
     ['Our Products']
