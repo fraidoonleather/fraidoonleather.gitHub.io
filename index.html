@@ -464,7 +464,14 @@ change('.card p',
     ['ارتباط با واتساپ'],
     ['Contact us on WhatsApp']
   );
+change('.card .btn',
+['سفارش در واتساپ'],
+['Order via WhatsApp']
+);
 
+document.querySelectorAll('body > div[style*="linear-gradient"] [data-fa][data-en]').forEach(el => {
+    el.textContent = fa ? el.dataset.fa : el.dataset.en;
+});
   document.querySelectorAll('.price').forEach(el => {
     const raw = el.dataset.fa || el.textContent;
     const digits = '۰۱۲۳۴۵۶۷۸۹';
